@@ -1,70 +1,70 @@
 <div align="center">
 
-# Abhishek Muralidharan
-
-**Backend Engineer &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Retrieval Engineering**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=25&repeat=true&cursor=false&lines=Backend+Engineer+%7C+AI+Systems+Builder;RAG+%2B+LLM+%2B+Production+Infrastructure;Systems+%3E+Models.+Always.)](https://github.com/inwrongplannet)
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhishek--m.netlify.app-58A6FF?style=for-the-badge&logo=netlify&logoColor=white)](https://abhishek-m.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekmg/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekmurali2006@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/inwrongplannet)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/inwrongplannet/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=620&height=28&repeat=true&cursor=true&lines=%24+whoami;Abhishek+Muralidharan;Backend+Engineer+%7C+AI+Systems;Systems+%3E+Models.+Always.)](https://github.com/inwrongplannet)
 
 </div>
 
----
+```console
+abhishek@inwrongplannet:~$ whoami
+Abhishek Muralidharan - backend engineer, AI systems, retrieval engineering
 
-I'm a **backend engineer** who builds **AI systems** — production APIs, retrieval pipelines, and explainable healthcare intelligence — where architecture matters more than prompts, and systems matter more than demos.
+abhishek@inwrongplannet:~$ cat about.txt
+Production APIs, retrieval pipelines, and explainable healthcare
+intelligence. Architecture over prompts, systems over demos.
 
-## Projects
+abhishek@inwrongplannet:~$ cat stack.json
+{
+  "languages": ["Python", "C++", "C", "Java"],
+  "backend":   ["FastAPI", "Flask", "Docker", "Neo4j", "MariaDB", "MongoDB", "MySQL", "Azure", "Linux", "Git"],
+  "ai_ml":     ["RAG", "CAG", "LangChain", "LangGraph", "XGBoost", "Groq", "Gemini"]
+}
 
-**[RAG-implementation](https://github.com/inwrongplannet/RAG-implementation)** — Self-hosted RAG orchestration framework: FastAPI backend with SSE-streamed query responses, pluggable FAISS + Gemini connectors, async ingestion via Redis/RQ, OpenTelemetry observability, and a React + TypeScript frontend. Fully containerized (Docker Compose).
-`Python` `FastAPI` `LangChain` `FAISS` `Gemini` `React` `TypeScript` `Redis` `Docker`
+abhishek@inwrongplannet:~$ cat highlights.log
+[win ] 4x hackathons, 2x ideathons, 6+ technical competitions
+[lead] Founding member & executive lead, The Big O Tech Club
+[lead] Event head, Tech Habba '25 - 2000+ participants, 150+ volunteers
 
-**[Project Aegis (KJU)](https://github.com/inwrongplannet/KJU)** — Healthcare intelligence platform: hybrid KG-RAG over a Neo4j + MariaDB patient graph, natural-language-to-Cypher query generation, and independent XGBoost risk models for cardiovascular disease, diabetes, and sepsis.
-`Python` `FastAPI` `Neo4j` `MariaDB` `FAISS` `Groq` `XGBoost` `Docker`
+abhishek@inwrongplannet:~$ cat education.txt
+B.E. Computer Science, Acharya Institute of Technology | 2027 | CGPA 8.4/10
 
-**[MediMax](https://github.com/IAteNoodles/MediMax)** — Multi-agent healthcare platform: LangGraph orchestration (Groq + MedGemma) for medical assessments, XGBoost risk models with SHAP explainability, a Neo4j knowledge graph, and a RAG chat agent (FAISS + Gemini) behind a React 19 dashboard.
-`Python` `FastAPI` `React` `LangGraph` `Neo4j` `XGBoost` `Docker`
+abhishek@inwrongplannet:~$ ls projects/
+link-forge/   Vouch/   RAG-implementation/   causal_rs/   KJU/   MediMax/
+```
 
-## Stack
+```console
+abhishek@inwrongplannet:~$ cd projects && cat */README.md | head
+```
 
-- **Languages** — `Python` `C++` `C` `Java`
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| [**link-forge**](https://github.com/inwrongplannet/link-forge) | URL shortener API with custom aliases, expiry, click analytics, accounts, and rate limits. Load-tested until it broke, then fixed: 50 to 1,646 redirects a second at 500 users and 0.03% errors. | `Python` `FastAPI` `Redis` `PostgreSQL` `Docker` |
+| [**Vouch**](https://github.com/inwrongplannet/Srujana_hackathon2026_Vouch) | Transparent, community-powered credit platform for thin-file borrowers: Web-of-Trust reputation, verified cash-flow analysis, explainable scoring with conformal prediction sets, affordability checks, and stress testing. | `Python` `FastAPI` `React` `OR-Tools` |
+| [**RAG-implementation**](https://github.com/inwrongplannet/RAG-implementation) | Self-hosted RAG orchestration framework: FastAPI backend with SSE-streamed responses, pluggable FAISS + Gemini connectors, async ingestion via Redis/RQ, OpenTelemetry observability, React + TypeScript frontend. | `Python` `FastAPI` `FAISS` `Gemini` `Redis` `Docker` |
+| [**causal_rs**](https://github.com/inwrongplannet/causal_rs) | Research pipeline combining structural causal models, counterfactual diversity scores, and PPO to recommend news that is both relevant and diverse. Significant NDCG gain over random (p=0.017). | `Python` `PyTorch` `DoWhy` `SB3` |
+| [**Project Aegis (KJU)**](https://github.com/inwrongplannet/KJU) | Healthcare intelligence platform: hybrid KG-RAG over a Neo4j + MariaDB patient graph, natural-language-to-Cypher, and independent XGBoost risk models for cardiovascular disease, diabetes, and sepsis. | `Python` `FastAPI` `Neo4j` `XGBoost` |
+| [**MediMax**](https://github.com/IAteNoodles/MediMax) | Multi-agent healthcare platform: LangGraph orchestration (Groq + MedGemma), XGBoost risk models with SHAP explainability, Neo4j knowledge graph, and a RAG chat agent behind a React 19 dashboard. | `Python` `FastAPI` `LangGraph` `Neo4j` `XGBoost` `React` |
 
-- **Backend & Systems** — `FastAPI` `Flask` `Docker` `Neo4j` `MariaDB` `MongoDB` `MySQL` `Azure` `Linux` `Git`
+```console
+abhishek@inwrongplannet:~$ tail -f now.log
+Building AI systems that bridge retrieval, agents, and production infrastructure.
+Currently exploring neuromorphic computing and next-gen agent architectures.
 
-- **AI & ML** — `RAG` `CAG` `LangChain` `LangGraph` `XGBoost` `Groq` `Gemini`
-
-## Highlights
-
-- **4x** Hackathon Wins
-
-- **2x** Ideathon Wins
-
-- **6+** Technical Competitions
-
-- **Founding Member & Executive Lead**, The Big O Tech Club
-
-- **Event Head**, Tech Habba '25 - 2000+ participants, 150+ volunteers
-
-## Now
-
-Building AI systems that bridge retrieval, agents, and production infrastructure — currently exploring neuromorphic computing and next-gen agent architectures.
-
-
-
-**Computer Science Undergrad**, Acharya Institute of Technology · 2027 · CGPA 8.4/10
-
-&nbsp;
+abhishek@inwrongplannet:~$ ./contact.sh
+```
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/inwrongplannet?ext=heatmap&border=0&font=JetBrains%20Mono&colors=050505,0a0a0a,ededed,a1a1aa,00e599,00e599,58a6ff,00e599)](https://leetcode.com/u/inwrongplannet/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhishek--m.netlify.app-0d1117?style=for-the-badge&logo=netlify&logoColor=3fb950&labelColor=0d1117&color=30363d)](https://abhishek-m.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhishekmg-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=0d1117&color=30363d)](https://www.linkedin.com/in/abhishekmg/)
+[![Email](https://img.shields.io/badge/Email-get_in_touch-0d1117?style=for-the-badge&logo=gmail&logoColor=f85149&labelColor=0d1117&color=30363d)](mailto:abhishekmurali2006@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-inwrongplannet-0d1117?style=for-the-badge&logo=leetcode&logoColor=ffa116&labelColor=0d1117&color=30363d)](https://leetcode.com/u/inwrongplannet/)
 
-*Systems > Models. Always.*
+<br/>
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/inwrongplannet?ext=heatmap&border=0&font=JetBrains%20Mono&colors=0d1117,0d1117,e6edf3,8b949e,3fb950,3fb950,58a6ff,3fb950)](https://leetcode.com/u/inwrongplannet/)
+
+```console
+abhishek@inwrongplannet:~$ exit
+```
 
 </div>
